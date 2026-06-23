@@ -114,7 +114,8 @@ const styles = StyleSheet.create({
 ```
 Caso não seja acostumado com o Flexbox, há diversos recursos online que explica em detalhes seu uso. Dentre elas, a mais comum é a propriedade `flex-direction`. Para um guia visual de como ela funciona, segue a figura abaixo:
 
-![Descrição visual da propriedade `flex-direction`](../figuras/flexDirection.svg){width=40%}
+<img src="../figuras/flexDirection.svg" width="40%" alt="Descrição visual da propriedade `flex-direction`">
+
 
 Notas
  : ^1^ Nem todas as propriedades CSS existem no React Native. Algumas foram omitidas. Perceba que propriedades CSS estão escritas utilizando hífen (chamado de `kebab-case`). Não é possível utilizar essa nomenclatura no código JavaScript, portanto utilizamos o `camelCase`, que alterna entre caixa alta e baixa a cada palavra. Então `flex-direction` vira `flexDirection`.
@@ -274,8 +275,7 @@ Na prática, a aplicação desse conceito reflete diretamente na organização d
 
 Quando criarmos componentes que definem pequenas estruturas de nosso aplicativo, como cabeçalhos, cartões *(cards)*, listas, grupo de botões, menus, ou qualquer outra funcionalidade do aplicativo, veja qual categoria ela se encaixa. Em geral, esse princípio não é *dogmático*, mas sim uma recomendação. A sugestão é iniciar o desenvolvimento de certa funcionalidade com isso em mente para organizar bem o projeto.
 
-
-![Descrição visual da Atomicidade](../figuras/atomicidade.svg){width=80%}
+<img src="../figuras/atomicidade.svg" width="80%" alt="Descrição visual da Atomicidade">
 
 ---
 

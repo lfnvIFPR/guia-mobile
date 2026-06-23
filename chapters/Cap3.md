@@ -110,7 +110,7 @@ Adicionar um arquivo adiciona uma rota. Mas como funciona uma rota?
 
 O roteamento do `expo-router` é **baseado em arquivos**. Isto é, a rota é o mapeamento direto da estrutura do sistema. Ter uma estrutura de arquivos como a seguinte:
 
-![&nbsp;](../figuras/diretorio1.svg){width=40%}
+<img src="../figuras/diretorio1.svg" width="40%">
 
 Disponibiliza as seguintes rotas:
 
@@ -131,7 +131,7 @@ Há algumas formas únicas de rotear arquivos, que podem ser úteis em seu aplic
 
 ### Rotas dinâmicas
 
-![&nbsp;](../figuras/diretorio3.svg){width=40%}
+<img src="../figuras/diretorio3.svg" width="40%">
 
 O nome de um arquivo cercado por colchetes (`[]`) cria uma **rota dinâmica**. Ou seja, quando roteamos para um link assim:
 
@@ -148,7 +148,7 @@ Pastas também têm a capacidade de capturar uma rota dinâmica. Por exemplo, co
 
 ### Grupos de rotas
 
-![&nbsp;](../figuras/diretorio4.svg){width=40%}
+<img src="../figuras/diretorio4.svg" width="40%">
 
 O nome de uma pasta cercado por parênteses (`()`) cria um **grupo de rotas**. Considere-os como uma *rota anônima*, isto é, um jeito de agrupar arquivos sem alterar sua rota. No exemplo acima, todos os arquivos são filhos da pasta `(abas)`, porém as páginas são expostas nos seguintes links:
 
@@ -207,7 +207,7 @@ Assim como no caso do layout Stack, consulte a documentação do Expo para o lay
 
 Criamos um layout de abas no celular. Resulta em algo parecido com o exemplo abaixo:
 
-![Layout *Tabs*, no celular](../figuras/tela1.svg){width=40%}
+<img src="../figuras/tela1.svg" width="40%" alt="Layout *Tabs*, no celular">
 
 ---
 

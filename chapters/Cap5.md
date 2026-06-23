@@ -105,7 +105,9 @@ Para conectar nosso aplicativo React Native a esse ecossistema, o primeiro passo
 
 Registre uma aplicação web no projeto Firebase. O sistema fornecerá um objeto de configuração contendo diversas chaves de acesso essenciais, como a `apiKey` e o `projectId`. Siga as instruções do site.
 
-![As instruções do projeto são listadas no site do Firebase. Há diversos guias no Google, caso necessite.](../figuras/firebase.png)
+
+<img src="../figuras/firebase.png" alt="As instruções do projeto são listadas no site do Firebase. Há diversos guias no Google, caso necessite.">
+
 
 Contudo, colar essas chaves sensíveis diretamente no seu código-fonte é uma falha de segurança gravíssima. Mesmo se não publicar seu aplicativo, você pode vazá-las em software de controle de versionamento.
 
@@ -377,8 +379,8 @@ return (
 
 Apertando o botão, o código aciona o método `Share.share()`, que pausa o aplicativo, aguardando a interação do usuário com o menu nativo do celular. São poucas linhas que que elevam consideravelmente a utilidade do sistema.
 
-![Exemplo da tela de compartilhamento](../figuras/compartilhar.svg){width=40%}
 
+<img src="../figuras/compartilhar.svg" width="40%" alt="Exemplo da tela de compartilhamento">
 
 Há inúmeras capacidades nativas que suportam inúmeros usos diferentes em aplicativos. Consulte cada um deles na documentação do React Native ou na do Expo. Instalar bibliotecas externas também é uma opção!
 
